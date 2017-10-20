@@ -1,6 +1,7 @@
-[toc]
 
+[toc]	
 # 快速安装Antdb
+
 Antdb（为了方便后续都简称为ADB）集群，有单独的一个管理模块（ADB manger）来管理，监控和维护。详细信息可以参考《ADB集群管理工具(ADB manager)使用手册.md》。下面就简单介绍下如何通过ADB manager快速部署ADB 集群。
 ## 第一章 初始化ADB manger
 
@@ -225,3 +226,4 @@ postgres=# monitor all ;
 (6 rows)
 ```
 **至此，ADB集群初始化完成！**
+
